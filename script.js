@@ -70,7 +70,7 @@ $('cats').innerHTML =
 
 // the runaway No
 const yes = $('yes'), no = $('no');
-const lines = ['No','Are you sure?','Think of the cats','They’re staring at you','Please? 🥺','Okay, that’s rude'];
+const lines = ['No','betull nii?','hmhmmmmmm','tuu cuking tengoo" kau sudaa','tolongg? 🥺','qichaaaaa ihhhhh'];
 let tries = 0;
 function dodge(e) {
   e.preventDefault();
